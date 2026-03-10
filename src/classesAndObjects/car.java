@@ -31,6 +31,4 @@ public class car {
 //        System.out.println("The speed is :"+speed);
         return speed;
     }
-
-
 }
